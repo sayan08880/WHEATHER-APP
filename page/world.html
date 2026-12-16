@@ -1,0 +1,34 @@
+<section class="weather-page">
+  <div class="header-row">
+    <h1 style="font-size:16px;font-weight:600;letter-spacing:0.4px;">🌍 World Cities</h1>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+      <span class="world-meta" id="worldCount">— cities</span>
+      <div class="unit-toggle">
+        <button type="button" class="toggle-btn active" id="btn-c">°C</button>
+        <button type="button" class="toggle-btn" id="btn-f">°F</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="world-toolbar">
+    <input class="search-input world-search" id="worldFilter" type="search" placeholder="Filter cities…" autocomplete="off" />
+    <span class="world-meta" id="worldMeta">Loading…</span>
+  </div>
+
+  <div class="glass main-card" style="padding:14px;">
+    <div class="world-grid" id="worldGrid">
+      <div class="loading-shimmer"></div>
+      <div class="loading-shimmer"></div>
+      <div class="loading-shimmer"></div>
+      <div class="loading-shimmer"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  if (window.WeatherApp && WeatherApp.initWorldPage) {
+    WeatherApp.initWorldPage();
+  }
+})();
+</script>

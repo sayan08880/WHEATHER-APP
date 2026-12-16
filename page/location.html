@@ -1,0 +1,96 @@
+<section class="weather-page">
+  <div class="header-row">
+    <h1 style="font-size:18px;font-weight:600;letter-spacing:0.5px;">📍 My Location</h1>
+    <div class="unit-toggle">
+      <button type="button" class="toggle-btn active" id="btn-c">°C</button>
+      <button type="button" class="toggle-btn" id="btn-f">°F</button>
+    </div>
+  </div>
+
+  <div class="search-bar">
+    <button type="button" class="btn btn-ghost" id="locBtn" title="Use my location">📍</button>
+    <input class="search-input" id="searchInput" type="text" placeholder="Search city, country…" autocomplete="off" />
+    <button type="button" class="btn btn-primary" id="searchBtn">Search</button>
+  </div>
+
+  <div id="errorMsg" class="error-msg" style="display:none;"></div>
+
+  <div class="glass main-card">
+    <div class="location-row">
+      <div>
+        <div class="location-name" id="cityName">Detecting location…</div>
+        <div class="location-sub" id="countryName">Allow location access or search a city</div>
+      </div>
+      <div class="clock-block">
+        <div class="clock-time" id="clockTime">--:--:--</div>
+        <div class="clock-date" id="clockDate">—</div>
+      </div>
+    </div>
+
+    <div class="weather-main">
+      <div class="weather-icon" id="weatherIcon">⏳</div>
+      <div>
+        <div class="temp-big"><span id="tempVal">--</span><span class="temp-unit" id="tempUnitDisp">°C</span></div>
+        <div class="weather-desc" id="weatherDesc">Loading weather…</div>
+        <div class="feels-like" id="feelsLike"></div>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Humidity</div>
+        <div class="stat-value"><span id="humidity">--</span><span class="stat-unit">%</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Wind</div>
+        <div class="stat-value"><span id="wind">--</span><span class="stat-unit"> km/h</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Visibility</div>
+        <div class="stat-value"><span id="visibility">--</span><span class="stat-unit"> km</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Pressure</div>
+        <div class="stat-value"><span id="pressure">--</span><span class="stat-unit"> hPa</span></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="stats-grid" style="grid-template-columns:repeat(4,1fr);">
+      <div class="stat-card">
+        <div class="stat-label">Sunrise</div>
+        <div class="stat-value" id="sunrise">--:--</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Sunset</div>
+        <div class="stat-value" id="sunset">--:--</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Clouds</div>
+        <div class="stat-value"><span id="clouds">--</span><span class="stat-unit">%</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Min / Max</div>
+        <div class="stat-value"><span id="tempMin">--</span>° / <span id="tempMax">--</span>°</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="glass main-card">
+    <div class="section-title">🌬️ Air Quality &amp; Pollution</div>
+    <div class="air-grid" id="airQuality">
+      <div class="loading-shimmer"></div>
+      <div class="loading-shimmer"></div>
+      <div class="loading-shimmer"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  if (window.WeatherApp && WeatherApp.initLocationPage) {
+    WeatherApp.initLocationPage();
+  }
+})();
+</script>

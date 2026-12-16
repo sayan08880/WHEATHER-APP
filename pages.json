@@ -1,0 +1,12 @@
+[
+  {
+    "name": "location",
+    "title": "LOCATION",
+    "path": "page/location.html"
+  },
+  {
+    "name": "world",
+    "title": "WORLD",
+    "path": "page/world.html"
+  }
+]
