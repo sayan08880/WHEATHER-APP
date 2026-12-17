@@ -1,4 +1,4 @@
-<section class="weather-page">
+<section class="weather-page world-page">
   <div class="header-row">
     <h1 style="font-size:16px;font-weight:600;letter-spacing:0.4px;">🌍 World Cities</h1>
     <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
@@ -11,16 +11,15 @@
   </div>
 
   <div class="world-toolbar">
-    <input class="search-input world-search" id="worldFilter" type="search" placeholder="Filter cities…" autocomplete="off" />
+    <input class="search-input world-search" id="worldFilter" type="search" placeholder="Search 500 cities or countries…" autocomplete="off" />
     <span class="world-meta" id="worldMeta">Loading…</span>
   </div>
 
-  <div class="glass main-card" style="padding:14px;">
-    <div class="world-grid" id="worldGrid">
-      <div class="loading-shimmer"></div>
-      <div class="loading-shimmer"></div>
-      <div class="loading-shimmer"></div>
-      <div class="loading-shimmer"></div>
+  <div class="glass world-panel">
+    <div class="world-scroll" id="worldScroll">
+      <div class="world-spacer" id="worldSpacer">
+        <div class="world-window" id="worldGrid"></div>
+      </div>
     </div>
   </div>
 </section>

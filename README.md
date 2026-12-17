@@ -5,7 +5,7 @@ Weather dashboard rebuilt on the **ARS (Advance Rendering System)** framework.
 ## Features
 
 - **Location tab** — geolocation weather, search, humidity, wind, visibility, pressure, sunrise/sunset, clouds, min/max, **air quality (AQI, PM2.5, PM10, CO, NO₂, O₃)**
-- **World tab** — live weather + local clocks for 12 major cities; tap a card to open it on Location
+- **World tab** — live weather + local clocks for **500 cities** (36 per screen, infinite scroll, lazy weather loading, 15‑min cache); tap a card to open it on Location
 - **Liquid glass UI** — frosted panels, soft orbs, sticky glass nav
 - **ARS multi-file structure** — shell + page fragments + engine modules (no single-file monolith)
 
@@ -23,6 +23,7 @@ WeatherARS/
 │   └── preloader.js
 ├── JS/
 │   ├── app.js          # Boot + nav
+│   ├── cities.js       # 500-city list (compact, edit here to add more)
 │   ├── router.js       # Hash routing
 │   └── weather-core.js # OpenWeather API helpers
 ├── page/

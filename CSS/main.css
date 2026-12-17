@@ -746,3 +746,35 @@ body {
   .main-card { padding: 18px; }
   .world-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; }
 }
+
+.world-card.wc-error { opacity: 0.6; }
+
+/* World tab: one centered box, 6 x 6 cities visible, scrolls inside itself */
+.world-page {
+  min-height: calc(100vh - 240px);
+  margin-bottom: -40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.world-panel {
+  padding: 14px;
+  width: 100%;
+}
+.world-scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;   /* wheel stays inside the box, page never scrolls */
+  position: relative;
+  padding-right: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(126,179,245,0.45) transparent;
+}
+.world-scroll::-webkit-scrollbar { width: 6px; }
+.world-scroll::-webkit-scrollbar-thumb { background: rgba(126,179,245,0.45); border-radius: 6px; }
+.world-spacer { position: relative; width: 100%; }
+.world-window { position: absolute; left: 0; right: 0; display: grid; }
+.world-card { overflow: hidden; }
+.world-empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 40px 0; }
+.world-window .world-card { padding: 8px 10px; }
+.world-window .wc-time { margin-top: 3px; }

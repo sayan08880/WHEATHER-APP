@@ -13,180 +13,8 @@
     '50d': '🌫️', '50n': '🌫️'
   };
 
-  /* 160+ major cities worldwide */
-  const WORLD_CITIES = [
-    { city: 'New York', country: 'US', tz: 'America/New_York', flag: '🇺🇸' },
-    { city: 'Los Angeles', country: 'US', tz: 'America/Los_Angeles', flag: '🇺🇸' },
-    { city: 'Chicago', country: 'US', tz: 'America/Chicago', flag: '🇺🇸' },
-    { city: 'Houston', country: 'US', tz: 'America/Chicago', flag: '🇺🇸' },
-    { city: 'Phoenix', country: 'US', tz: 'America/Phoenix', flag: '🇺🇸' },
-    { city: 'Philadelphia', country: 'US', tz: 'America/New_York', flag: '🇺🇸' },
-    { city: 'San Antonio', country: 'US', tz: 'America/Chicago', flag: '🇺🇸' },
-    { city: 'San Diego', country: 'US', tz: 'America/Los_Angeles', flag: '🇺🇸' },
-    { city: 'Dallas', country: 'US', tz: 'America/Chicago', flag: '🇺🇸' },
-    { city: 'San Francisco', country: 'US', tz: 'America/Los_Angeles', flag: '🇺🇸' },
-    { city: 'Seattle', country: 'US', tz: 'America/Los_Angeles', flag: '🇺🇸' },
-    { city: 'Denver', country: 'US', tz: 'America/Denver', flag: '🇺🇸' },
-    { city: 'Boston', country: 'US', tz: 'America/New_York', flag: '🇺🇸' },
-    { city: 'Miami', country: 'US', tz: 'America/New_York', flag: '🇺🇸' },
-    { city: 'Atlanta', country: 'US', tz: 'America/New_York', flag: '🇺🇸' },
-    { city: 'Washington', country: 'US', tz: 'America/New_York', flag: '🇺🇸' },
-    { city: 'Las Vegas', country: 'US', tz: 'America/Los_Angeles', flag: '🇺🇸' },
-    { city: 'Detroit', country: 'US', tz: 'America/Detroit', flag: '🇺🇸' },
-    { city: 'Portland', country: 'US', tz: 'America/Los_Angeles', flag: '🇺🇸' },
-    { city: 'Anchorage', country: 'US', tz: 'America/Anchorage', flag: '🇺🇸' },
-    { city: 'Honolulu', country: 'US', tz: 'Pacific/Honolulu', flag: '🇺🇸' },
-    { city: 'Toronto', country: 'CA', tz: 'America/Toronto', flag: '🇨🇦' },
-    { city: 'Vancouver', country: 'CA', tz: 'America/Vancouver', flag: '🇨🇦' },
-    { city: 'Montreal', country: 'CA', tz: 'America/Toronto', flag: '🇨🇦' },
-    { city: 'Calgary', country: 'CA', tz: 'America/Edmonton', flag: '🇨🇦' },
-    { city: 'Ottawa', country: 'CA', tz: 'America/Toronto', flag: '🇨🇦' },
-    { city: 'Mexico City', country: 'MX', tz: 'America/Mexico_City', flag: '🇲🇽' },
-    { city: 'Guadalajara', country: 'MX', tz: 'America/Mexico_City', flag: '🇲🇽' },
-    { city: 'Monterrey', country: 'MX', tz: 'America/Monterrey', flag: '🇲🇽' },
-    { city: 'Cancun', country: 'MX', tz: 'America/Cancun', flag: '🇲🇽' },
-    { city: 'Sao Paulo', country: 'BR', tz: 'America/Sao_Paulo', flag: '🇧🇷' },
-    { city: 'Rio de Janeiro', country: 'BR', tz: 'America/Sao_Paulo', flag: '🇧🇷' },
-    { city: 'Brasilia', country: 'BR', tz: 'America/Sao_Paulo', flag: '🇧🇷' },
-    { city: 'Salvador', country: 'BR', tz: 'America/Bahia', flag: '🇧🇷' },
-    { city: 'Buenos Aires', country: 'AR', tz: 'America/Argentina/Buenos_Aires', flag: '🇦🇷' },
-    { city: 'Cordoba', country: 'AR', tz: 'America/Argentina/Cordoba', flag: '🇦🇷' },
-    { city: 'Santiago', country: 'CL', tz: 'America/Santiago', flag: '🇨🇱' },
-    { city: 'Lima', country: 'PE', tz: 'America/Lima', flag: '🇵🇪' },
-    { city: 'Bogota', country: 'CO', tz: 'America/Bogota', flag: '🇨🇴' },
-    { city: 'Medellin', country: 'CO', tz: 'America/Bogota', flag: '🇨🇴' },
-    { city: 'Caracas', country: 'VE', tz: 'America/Caracas', flag: '🇻🇪' },
-    { city: 'Quito', country: 'EC', tz: 'America/Guayaquil', flag: '🇪🇨' },
-    { city: 'Montevideo', country: 'UY', tz: 'America/Montevideo', flag: '🇺🇾' },
-    { city: 'Asuncion', country: 'PY', tz: 'America/Asuncion', flag: '🇵🇾' },
-    { city: 'La Paz', country: 'BO', tz: 'America/La_Paz', flag: '🇧🇴' },
-    { city: 'Havana', country: 'CU', tz: 'America/Havana', flag: '🇨🇺' },
-    { city: 'San Jose', country: 'CR', tz: 'America/Costa_Rica', flag: '🇨🇷' },
-    { city: 'Panama City', country: 'PA', tz: 'America/Panama', flag: '🇵🇦' },
-    { city: 'London', country: 'GB', tz: 'Europe/London', flag: '🇬🇧' },
-    { city: 'Manchester', country: 'GB', tz: 'Europe/London', flag: '🇬🇧' },
-    { city: 'Birmingham', country: 'GB', tz: 'Europe/London', flag: '🇬🇧' },
-    { city: 'Edinburgh', country: 'GB', tz: 'Europe/London', flag: '🇬🇧' },
-    { city: 'Paris', country: 'FR', tz: 'Europe/Paris', flag: '🇫🇷' },
-    { city: 'Marseille', country: 'FR', tz: 'Europe/Paris', flag: '🇫🇷' },
-    { city: 'Lyon', country: 'FR', tz: 'Europe/Paris', flag: '🇫🇷' },
-    { city: 'Berlin', country: 'DE', tz: 'Europe/Berlin', flag: '🇩🇪' },
-    { city: 'Munich', country: 'DE', tz: 'Europe/Berlin', flag: '🇩🇪' },
-    { city: 'Hamburg', country: 'DE', tz: 'Europe/Berlin', flag: '🇩🇪' },
-    { city: 'Frankfurt', country: 'DE', tz: 'Europe/Berlin', flag: '🇩🇪' },
-    { city: 'Madrid', country: 'ES', tz: 'Europe/Madrid', flag: '🇪🇸' },
-    { city: 'Barcelona', country: 'ES', tz: 'Europe/Madrid', flag: '🇪🇸' },
-    { city: 'Valencia', country: 'ES', tz: 'Europe/Madrid', flag: '🇪🇸' },
-    { city: 'Seville', country: 'ES', tz: 'Europe/Madrid', flag: '🇪🇸' },
-    { city: 'Rome', country: 'IT', tz: 'Europe/Rome', flag: '🇮🇹' },
-    { city: 'Milan', country: 'IT', tz: 'Europe/Rome', flag: '🇮🇹' },
-    { city: 'Naples', country: 'IT', tz: 'Europe/Rome', flag: '🇮🇹' },
-    { city: 'Venice', country: 'IT', tz: 'Europe/Rome', flag: '🇮🇹' },
-    { city: 'Amsterdam', country: 'NL', tz: 'Europe/Amsterdam', flag: '🇳🇱' },
-    { city: 'Rotterdam', country: 'NL', tz: 'Europe/Amsterdam', flag: '🇳🇱' },
-    { city: 'Brussels', country: 'BE', tz: 'Europe/Brussels', flag: '🇧🇪' },
-    { city: 'Zurich', country: 'CH', tz: 'Europe/Zurich', flag: '🇨🇭' },
-    { city: 'Geneva', country: 'CH', tz: 'Europe/Zurich', flag: '🇨🇭' },
-    { city: 'Vienna', country: 'AT', tz: 'Europe/Vienna', flag: '🇦🇹' },
-    { city: 'Lisbon', country: 'PT', tz: 'Europe/Lisbon', flag: '🇵🇹' },
-    { city: 'Porto', country: 'PT', tz: 'Europe/Lisbon', flag: '🇵🇹' },
-    { city: 'Dublin', country: 'IE', tz: 'Europe/Dublin', flag: '🇮🇪' },
-    { city: 'Stockholm', country: 'SE', tz: 'Europe/Stockholm', flag: '🇸🇪' },
-    { city: 'Oslo', country: 'NO', tz: 'Europe/Oslo', flag: '🇳🇴' },
-    { city: 'Copenhagen', country: 'DK', tz: 'Europe/Copenhagen', flag: '🇩🇰' },
-    { city: 'Helsinki', country: 'FI', tz: 'Europe/Helsinki', flag: '🇫🇮' },
-    { city: 'Warsaw', country: 'PL', tz: 'Europe/Warsaw', flag: '🇵🇱' },
-    { city: 'Krakow', country: 'PL', tz: 'Europe/Warsaw', flag: '🇵🇱' },
-    { city: 'Prague', country: 'CZ', tz: 'Europe/Prague', flag: '🇨🇿' },
-    { city: 'Budapest', country: 'HU', tz: 'Europe/Budapest', flag: '🇭🇺' },
-    { city: 'Bucharest', country: 'RO', tz: 'Europe/Bucharest', flag: '🇷🇴' },
-    { city: 'Athens', country: 'GR', tz: 'Europe/Athens', flag: '🇬🇷' },
-    { city: 'Istanbul', country: 'TR', tz: 'Europe/Istanbul', flag: '🇹🇷' },
-    { city: 'Ankara', country: 'TR', tz: 'Europe/Istanbul', flag: '🇹🇷' },
-    { city: 'Moscow', country: 'RU', tz: 'Europe/Moscow', flag: '🇷🇺' },
-    { city: 'Saint Petersburg', country: 'RU', tz: 'Europe/Moscow', flag: '🇷🇺' },
-    { city: 'Kyiv', country: 'UA', tz: 'Europe/Kyiv', flag: '🇺🇦' },
-    { city: 'Minsk', country: 'BY', tz: 'Europe/Minsk', flag: '🇧🇾' },
-    { city: 'Reykjavik', country: 'IS', tz: 'Atlantic/Reykjavik', flag: '🇮🇸' },
-    { city: 'Dubai', country: 'AE', tz: 'Asia/Dubai', flag: '🇦🇪' },
-    { city: 'Abu Dhabi', country: 'AE', tz: 'Asia/Dubai', flag: '🇦🇪' },
-    { city: 'Riyadh', country: 'SA', tz: 'Asia/Riyadh', flag: '🇸🇦' },
-    { city: 'Jeddah', country: 'SA', tz: 'Asia/Riyadh', flag: '🇸🇦' },
-    { city: 'Doha', country: 'QA', tz: 'Asia/Qatar', flag: '🇶🇦' },
-    { city: 'Kuwait City', country: 'KW', tz: 'Asia/Kuwait', flag: '🇰🇼' },
-    { city: 'Manama', country: 'BH', tz: 'Asia/Bahrain', flag: '🇧🇭' },
-    { city: 'Muscat', country: 'OM', tz: 'Asia/Muscat', flag: '🇴🇲' },
-    { city: 'Tehran', country: 'IR', tz: 'Asia/Tehran', flag: '🇮🇷' },
-    { city: 'Baghdad', country: 'IQ', tz: 'Asia/Baghdad', flag: '🇮🇶' },
-    { city: 'Tel Aviv', country: 'IL', tz: 'Asia/Jerusalem', flag: '🇮🇱' },
-    { city: 'Jerusalem', country: 'IL', tz: 'Asia/Jerusalem', flag: '🇮🇱' },
-    { city: 'Amman', country: 'JO', tz: 'Asia/Amman', flag: '🇯🇴' },
-    { city: 'Beirut', country: 'LB', tz: 'Asia/Beirut', flag: '🇱🇧' },
-    { city: 'Cairo', country: 'EG', tz: 'Africa/Cairo', flag: '🇪🇬' },
-    { city: 'Alexandria', country: 'EG', tz: 'Africa/Cairo', flag: '🇪🇬' },
-    { city: 'Casablanca', country: 'MA', tz: 'Africa/Casablanca', flag: '🇲🇦' },
-    { city: 'Marrakesh', country: 'MA', tz: 'Africa/Casablanca', flag: '🇲🇦' },
-    { city: 'Algiers', country: 'DZ', tz: 'Africa/Algiers', flag: '🇩🇿' },
-    { city: 'Tunis', country: 'TN', tz: 'Africa/Tunis', flag: '🇹🇳' },
-    { city: 'Lagos', country: 'NG', tz: 'Africa/Lagos', flag: '🇳🇬' },
-    { city: 'Abuja', country: 'NG', tz: 'Africa/Lagos', flag: '🇳🇬' },
-    { city: 'Nairobi', country: 'KE', tz: 'Africa/Nairobi', flag: '🇰🇪' },
-    { city: 'Addis Ababa', country: 'ET', tz: 'Africa/Addis_Ababa', flag: '🇪🇹' },
-    { city: 'Accra', country: 'GH', tz: 'Africa/Accra', flag: '🇬🇭' },
-    { city: 'Dakar', country: 'SN', tz: 'Africa/Dakar', flag: '🇸🇳' },
-    { city: 'Johannesburg', country: 'ZA', tz: 'Africa/Johannesburg', flag: '🇿🇦' },
-    { city: 'Cape Town', country: 'ZA', tz: 'Africa/Johannesburg', flag: '🇿🇦' },
-    { city: 'Durban', country: 'ZA', tz: 'Africa/Johannesburg', flag: '🇿🇦' },
-    { city: 'Dar es Salaam', country: 'TZ', tz: 'Africa/Dar_es_Salaam', flag: '🇹🇿' },
-    { city: 'Kampala', country: 'UG', tz: 'Africa/Kampala', flag: '🇺🇬' },
-    { city: 'Kigali', country: 'RW', tz: 'Africa/Kigali', flag: '🇷🇼' },
-    { city: 'Mumbai', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Delhi', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Bangalore', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Hyderabad', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Chennai', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Kolkata', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Pune', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Ahmedabad', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Jaipur', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Lucknow', country: 'IN', tz: 'Asia/Kolkata', flag: '🇮🇳' },
-    { city: 'Karachi', country: 'PK', tz: 'Asia/Karachi', flag: '🇵🇰' },
-    { city: 'Lahore', country: 'PK', tz: 'Asia/Karachi', flag: '🇵🇰' },
-    { city: 'Islamabad', country: 'PK', tz: 'Asia/Karachi', flag: '🇵🇰' },
-    { city: 'Dhaka', country: 'BD', tz: 'Asia/Dhaka', flag: '🇧🇩' },
-    { city: 'Colombo', country: 'LK', tz: 'Asia/Colombo', flag: '🇱🇰' },
-    { city: 'Kathmandu', country: 'NP', tz: 'Asia/Kathmandu', flag: '🇳🇵' },
-    { city: 'Bangkok', country: 'TH', tz: 'Asia/Bangkok', flag: '🇹🇭' },
-    { city: 'Singapore', country: 'SG', tz: 'Asia/Singapore', flag: '🇸🇬' },
-    { city: 'Kuala Lumpur', country: 'MY', tz: 'Asia/Kuala_Lumpur', flag: '🇲🇾' },
-    { city: 'Jakarta', country: 'ID', tz: 'Asia/Jakarta', flag: '🇮🇩' },
-    { city: 'Denpasar', country: 'ID', tz: 'Asia/Makassar', flag: '🇮🇩' },
-    { city: 'Manila', country: 'PH', tz: 'Asia/Manila', flag: '🇵🇭' },
-    { city: 'Ho Chi Minh City', country: 'VN', tz: 'Asia/Ho_Chi_Minh', flag: '🇻🇳' },
-    { city: 'Hanoi', country: 'VN', tz: 'Asia/Bangkok', flag: '🇻🇳' },
-    { city: 'Yangon', country: 'MM', tz: 'Asia/Yangon', flag: '🇲🇲' },
-    { city: 'Phnom Penh', country: 'KH', tz: 'Asia/Phnom_Penh', flag: '🇰🇭' },
-    { city: 'Tokyo', country: 'JP', tz: 'Asia/Tokyo', flag: '🇯🇵' },
-    { city: 'Osaka', country: 'JP', tz: 'Asia/Tokyo', flag: '🇯🇵' },
-    { city: 'Kyoto', country: 'JP', tz: 'Asia/Tokyo', flag: '🇯🇵' },
-    { city: 'Sapporo', country: 'JP', tz: 'Asia/Tokyo', flag: '🇯🇵' },
-    { city: 'Seoul', country: 'KR', tz: 'Asia/Seoul', flag: '🇰🇷' },
-    { city: 'Busan', country: 'KR', tz: 'Asia/Seoul', flag: '🇰🇷' },
-    { city: 'Beijing', country: 'CN', tz: 'Asia/Shanghai', flag: '🇨🇳' },
-    { city: 'Shanghai', country: 'CN', tz: 'Asia/Shanghai', flag: '🇨🇳' },
-    { city: 'Guangzhou', country: 'CN', tz: 'Asia/Shanghai', flag: '🇨🇳' },
-    { city: 'Shenzhen', country: 'CN', tz: 'Asia/Shanghai', flag: '🇨🇳' },
-    { city: 'Hong Kong', country: 'HK', tz: 'Asia/Hong_Kong', flag: '🇭🇰' },
-    { city: 'Taipei', country: 'TW', tz: 'Asia/Taipei', flag: '🇹🇼' },
-    { city: 'Sydney', country: 'AU', tz: 'Australia/Sydney', flag: '🇦🇺' },
-    { city: 'Melbourne', country: 'AU', tz: 'Australia/Melbourne', flag: '🇦🇺' },
-    { city: 'Brisbane', country: 'AU', tz: 'Australia/Brisbane', flag: '🇦🇺' },
-    { city: 'Perth', country: 'AU', tz: 'Australia/Perth', flag: '🇦🇺' },
-    { city: 'Adelaide', country: 'AU', tz: 'Australia/Adelaide', flag: '🇦🇺' },
-    { city: 'Auckland', country: 'NZ', tz: 'Pacific/Auckland', flag: '🇳🇿' },
-    { city: 'Wellington', country: 'NZ', tz: 'Pacific/Auckland', flag: '🇳🇿' },
-    { city: 'Suva', country: 'FJ', tz: 'Pacific/Fiji', flag: '🇫🇯' }
-  ];
+  /* 500 cities — defined in JS/cities.js (loaded before this file) */
+  const WORLD_CITIES = global.WORLD_CITIES || [];
 
   const AQI_LABELS = {
     1: { text: 'Good', cls: 'aqi-1' },
@@ -422,105 +250,243 @@
     fetchWeather(null, null, q);
   }
 
-  let worldFilter = '';
+  /* ---------- World tab: ONE centered scroll box, 6 x 6 cities visible ----------
+     Only the rows currently in view (+1 above/below) are in the DOM. Scrolling
+     the box swaps in the next cities; the page itself does not scroll. */
 
-  function updateWorldMeta(loaded, total) {
-    const el = document.getElementById('worldMeta');
-    if (!el) return;
-    el.textContent = loaded + ' / ' + total + ' cities loaded';
+  const GAP = 8;
+  const VIEW_ROWS = 6;
+  const CACHE_TTL = 15 * 60 * 1000;
+  const MAX_PER_MIN = 50;          // OpenWeather free tier = 60 calls / min
+  const MAX_PARALLEL = 5;
+
+  let worldFilter = '';
+  let worldList = [];              // indexes into WORLD_CITIES after filtering
+  let cols = 6;
+  let rowH = 96;
+  let lastStart = -1, lastEnd = -1;
+  let worldQueue = [];
+  let worldActive = 0;
+  let worldPausedUntil = 0;
+  let worldStamps = [];
+  let worldRaf = 0;
+  const worldData = {};            // index -> weather json
+  const worldErr = {};             // index -> error text
+  const worldTries = {};
+  const clockFmt = {};
+
+  function cacheGet(i) {
+    try {
+      const raw = localStorage.getItem('ars:wx:' + i);
+      if (!raw) return null;
+      const o = JSON.parse(raw);
+      return Date.now() - o.t < CACHE_TTL ? o.data : null;
+    } catch { return null; }
+  }
+  function cacheSet(i, data) {
+    try { localStorage.setItem('ars:wx:' + i, JSON.stringify({ t: Date.now(), data })); } catch {}
   }
 
-  async function fetchWorldCities() {
-    const grid = document.getElementById('worldGrid');
-    if (!grid) return;
+  function cityTime(tz) {
+    try {
+      if (!clockFmt[tz]) {
+        clockFmt[tz] = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: tz });
+      }
+      return clockFmt[tz].format(new Date());
+    } catch { return '--:--'; }
+  }
 
-    const total = WORLD_CITIES.length;
-    const BATCH = 20;
-    let loaded = 0;
-    updateWorldMeta(0, total);
+  function cardHTML(i) {
+    const c = WORLD_CITIES[i];
+    const d = worldData[i];
+    let icon = '', temp = '--°', desc = worldErr[i] ? worldErr[i] : 'Loading…', cls = worldErr[i] ? ' wc-error' : '';
+    let tc = '';
+    if (d) {
+      const t = Math.round(d.main.temp);
+      temp = (unit === 'C' ? t : cToF(t)) + '°' + unit;
+      icon = getWeatherIcon(d.weather[0].icon);
+      desc = d.weather[0].description;
+      cls = '';
+      tc = ' data-temp-c="' + t + '"';
+    }
+    return `<div class="world-card${cls}" data-i="${i}" data-tz="${c.tz}"${tc}>
+      <div class="wc-top"><span class="wc-city">${c.flag} ${c.city}</span><span class="wc-icon">${icon}</span></div>
+      <div class="wc-temp">${temp}</div>
+      <div class="wc-desc">${desc}</div>
+      <div class="wc-time">${cityTime(c.tz)}</div>
+    </div>`;
+  }
 
-    // Show placeholders immediately
-    renderWorldCards();
+  function updateCard(i) {
+    const card = document.querySelector('.world-card[data-i="' + i + '"]');
+    if (!card) return;
+    card.outerHTML = cardHTML(i);
+  }
 
-    for (let i = 0; i < total; i += BATCH) {
-      const batch = WORLD_CITIES.slice(i, i + BATCH);
-      await Promise.all(batch.map(async (c) => {
-        try {
-          const url = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(c.city + ',' + c.country)}&appid=${API_KEY}&units=metric`;
-          const res = await fetch(url);
-          const data = await res.json();
-          worldWeatherData[c.city] = { data, meta: c };
-        } catch {
-          worldWeatherData[c.city] = { data: null, meta: c };
-        }
-        loaded++;
-      }));
-      updateWorldMeta(loaded, total);
-      renderWorldCards();
-      // short pause between batches to stay under free-tier rate limits
-      if (i + BATCH < total) await new Promise((r) => setTimeout(r, 350));
+  // °C/°F toggle: refresh temperatures of cards currently in the DOM
+  function renderWorldCards() {
+    document.querySelectorAll('.world-card[data-temp-c]').forEach((card) => {
+      const c = Number(card.dataset.tempC);
+      card.querySelector('.wc-temp').textContent = (unit === 'C' ? c : cToF(c)) + '°' + unit;
+    });
+  }
+
+  /* ---- weather fetching (only for cities that are on screen) ---- */
+
+  function isRendered(i) {
+    return !!document.querySelector('.world-card[data-i="' + i + '"]');
+  }
+
+  function pumpQueue() {
+    if (!document.getElementById('worldGrid')) { worldQueue = []; return; }
+    while (worldQueue.length && worldActive < MAX_PARALLEL) {
+      const now = Date.now();
+      worldStamps = worldStamps.filter((t) => now - t < 60000);
+      if (now < worldPausedUntil) { setTimeout(pumpQueue, worldPausedUntil - now + 50); return; }
+      if (worldStamps.length >= MAX_PER_MIN) {
+        setTimeout(pumpQueue, 60000 - (now - worldStamps[0]) + 50);
+        return;
+      }
+      const i = worldQueue.shift();
+      if (worldData[i] || !isRendered(i)) continue;   // scrolled away or already loaded
+      worldStamps.push(now);
+      worldActive++;
+      loadCity(i).finally(() => { worldActive--; pumpQueue(); });
     }
   }
 
-  function filteredCities() {
-    const q = (worldFilter || '').trim().toLowerCase();
-    if (!q) return WORLD_CITIES;
-    return WORLD_CITIES.filter((c) =>
-      c.city.toLowerCase().includes(q) ||
-      c.country.toLowerCase().includes(q)
-    );
-  }
-
-  function renderWorldCards() {
-    const grid = document.getElementById('worldGrid');
-    if (!grid) return;
-    const list = filteredCities();
-    grid.innerHTML = list.map((c) => {
-      const entry = worldWeatherData[c.city];
-      if (!entry || !entry.data || entry.data.cod !== 200) {
-        return `<div class="world-card" data-city="${c.city}" data-country="${c.country}" data-tz="${c.tz}">
-          <div class="wc-top"><span class="wc-city">${c.flag} ${c.city}</span></div>
-          <div class="wc-temp">--°</div>
-          <div class="wc-desc">Loading…</div>
-          <div class="wc-time">--:--</div>
-        </div>`;
+  async function loadCity(i) {
+    const c = WORLD_CITIES[i];
+    try {
+      const url = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(c.city + ',' + c.country)}&appid=${API_KEY}&units=metric`;
+      const res = await fetch(url);
+      if (res.status === 429) {
+        worldQueue.unshift(i);
+        worldPausedUntil = Date.now() + 15000;
+        return;
       }
-      const d = entry.data;
-      const tempC = Math.round(d.main.temp);
-      const tempDisp = unit === 'C' ? tempC : cToF(tempC);
-      const icon = getWeatherIcon(d.weather[0].icon);
-      const localTime = getCityTime(c.tz);
-      return `
-        <div class="world-card" data-city="${c.city}" data-country="${c.country}" data-tz="${c.tz}">
-          <div class="wc-top">
-            <span class="wc-city">${c.flag} ${c.city}</span>
-            <span class="wc-icon">${icon}</span>
-          </div>
-          <div class="wc-temp">${tempDisp}°${unit}</div>
-          <div class="wc-desc">${d.weather[0].description}</div>
-          <div class="wc-time">${localTime}</div>
-        </div>`;
-    }).join('');
-
-    grid.querySelectorAll('.world-card[data-city]').forEach((card) => {
-      card.addEventListener('click', () => {
-        const city = card.getAttribute('data-city');
-        const country = card.getAttribute('data-country');
-        if (global.ARS && ARS.Router) {
-          sessionStorage.setItem('ars:pendingCity', city + ',' + country);
-          ARS.Router.load('location');
-        }
-      });
-    });
+      const data = await res.json();
+      if (res.ok && data && Number(data.cod) === 200 && data.main) {
+        worldData[i] = data;
+        delete worldErr[i];
+        cacheSet(i, data);
+      } else {
+        worldErr[i] = res.status === 401 ? 'API key error' : res.status === 404 ? 'Not found' : 'Error ' + res.status;
+      }
+    } catch {
+      worldErr[i] = 'Network error';
+    }
+    updateCard(i);
   }
+
+  /* ---- windowed rendering ---- */
+
+  function scrollEl() { return document.getElementById('worldScroll'); }
+
+  function layout() {
+    const sc = scrollEl();
+    if (!sc) return;
+    const w = sc.clientWidth;
+    cols = w >= 760 ? 6 : w >= 520 ? 4 : w >= 340 ? 3 : 2;
+    // fit 6 rows into the available height, never too cramped
+    const avail = window.innerHeight - 320;
+    rowH = Math.max(84, Math.min(104, Math.floor((avail - (VIEW_ROWS - 1) * GAP) / VIEW_ROWS)));
+    const panelH = VIEW_ROWS * rowH + (VIEW_ROWS - 1) * GAP;
+    sc.style.height = panelH + 'px';
+    const grid = document.getElementById('worldGrid');
+    grid.style.gridTemplateColumns = 'repeat(' + cols + ', 1fr)';
+    grid.style.gridAutoRows = rowH + 'px';
+    grid.style.gap = GAP + 'px';
+    const rows = Math.ceil(worldList.length / cols);
+    document.getElementById('worldSpacer').style.height = Math.max(0, rows * (rowH + GAP) - GAP) + 'px';
+    lastStart = lastEnd = -1;
+    renderWindow();
+  }
+
+  function renderWindow() {
+    const sc = scrollEl();
+    const grid = document.getElementById('worldGrid');
+    if (!sc || !grid) return;
+    const stride = rowH + GAP;
+    const totalRows = Math.ceil(worldList.length / cols);
+    const firstVisible = Math.floor(sc.scrollTop / stride);
+    const start = Math.max(0, firstVisible - 1);
+    const end = Math.min(totalRows, firstVisible + VIEW_ROWS + 1);   // exclusive
+
+    // status text: which cities are on screen right now
+    const meta = document.getElementById('worldMeta');
+    if (meta) {
+      if (!worldList.length) meta.textContent = 'No cities match';
+      else {
+        const from = firstVisible * cols + 1;
+        const to = Math.min(worldList.length, (firstVisible + VIEW_ROWS) * cols);
+        meta.textContent = 'Cities ' + from + '–' + to + ' of ' + worldList.length;
+      }
+    }
+
+    if (start === lastStart && end === lastEnd) return;
+    lastStart = start; lastEnd = end;
+
+    grid.style.top = (start * stride) + 'px';
+    const ids = worldList.slice(start * cols, end * cols);
+    grid.innerHTML = worldList.length
+      ? ids.map(cardHTML).join('')
+      : '<div class="world-empty">No cities match your search.</div>';
+
+    // queue weather for the cities now on screen (visible rows first)
+    const fresh = [];
+    ids.forEach((i) => {
+      if (worldData[i]) return;
+      const cached = cacheGet(i);
+      if (cached) { worldData[i] = cached; updateCard(i); return; }
+      if (worldErr[i] && (worldTries[i] = (worldTries[i] || 0) + 1) > 3) return;
+      delete worldErr[i];
+      fresh.push(i);
+    });
+    worldQueue = fresh.concat(worldQueue.filter((i) => !fresh.includes(i)));
+    pumpQueue();
+  }
+
+  function onWorldScroll() {
+    if (worldRaf) return;
+    worldRaf = requestAnimationFrame(() => { worldRaf = 0; renderWindow(); });
+  }
+
+  function applyFilter() {
+    const q = worldFilter.trim().toLowerCase();
+    worldList = [];
+    WORLD_CITIES.forEach((c, i) => {
+      if (!q || c.city.toLowerCase().includes(q) || c.country.toLowerCase().includes(q) ||
+          (COUNTRY_NAMES[c.country] || '').toLowerCase().includes(q)) worldList.push(i);
+    });
+    worldQueue = [];
+    const sc = scrollEl();
+    if (sc) sc.scrollTop = 0;
+    layout();
+  }
+
+  const COUNTRY_NAMES = {
+    US: 'United States', CA: 'Canada', MX: 'Mexico', GB: 'United Kingdom', IN: 'India', CN: 'China',
+    JP: 'Japan', KR: 'South Korea', DE: 'Germany', FR: 'France', ES: 'Spain', IT: 'Italy', BR: 'Brazil',
+    AR: 'Argentina', AU: 'Australia', NZ: 'New Zealand', RU: 'Russia', TR: 'Turkey', AE: 'UAE',
+    SA: 'Saudi Arabia', ZA: 'South Africa', EG: 'Egypt', NG: 'Nigeria', KE: 'Kenya', PK: 'Pakistan',
+    BD: 'Bangladesh', ID: 'Indonesia', TH: 'Thailand', VN: 'Vietnam', MY: 'Malaysia', PH: 'Philippines',
+    SG: 'Singapore', NL: 'Netherlands', CH: 'Switzerland', SE: 'Sweden', NO: 'Norway', PL: 'Poland',
+    UA: 'Ukraine', IR: 'Iran', IQ: 'Iraq', IL: 'Israel', LK: 'Sri Lanka', NP: 'Nepal', HK: 'Hong Kong',
+    TW: 'Taiwan', CL: 'Chile', CO: 'Colombia', PE: 'Peru', MA: 'Morocco', DZ: 'Algeria', ET: 'Ethiopia'
+  };
 
   function startWorldClocks() {
     if (worldClockInterval) clearInterval(worldClockInterval);
     worldClockInterval = setInterval(() => {
+      if (!document.getElementById('worldGrid')) {
+        clearInterval(worldClockInterval);
+        worldClockInterval = null;
+        return;
+      }
       document.querySelectorAll('.world-card[data-tz]').forEach((card) => {
-        const tz = card.getAttribute('data-tz');
-        const timeEl = card.querySelector('.wc-time');
-        if (timeEl && tz) timeEl.textContent = getCityTime(tz);
+        const el = card.querySelector('.wc-time');
+        if (el) el.textContent = cityTime(card.getAttribute('data-tz'));
       });
     }, 1000);
   }
@@ -555,17 +521,42 @@
     const btnC = document.getElementById('btn-c');
     const btnF = document.getElementById('btn-f');
     const filterInput = document.getElementById('worldFilter');
+    const grid = document.getElementById('worldGrid');
+    const sc = scrollEl();
     if (btnC) btnC.addEventListener('click', () => setUnit('C'));
     if (btnF) btnF.addEventListener('click', () => setUnit('F'));
+    if (!grid || !sc) return;
+
+    worldFilter = '';
+    worldQueue = [];
+
+    let t = null;
     if (filterInput) {
       filterInput.addEventListener('input', () => {
-        worldFilter = filterInput.value;
-        renderWorldCards();
+        clearTimeout(t);
+        t = setTimeout(() => { worldFilter = filterInput.value; applyFilter(); }, 150);
       });
     }
+
+    sc.addEventListener('scroll', onWorldScroll, { passive: true });
+    window.addEventListener('resize', () => { if (document.getElementById('worldScroll')) layout(); });
+
+    // open a city on the Location tab
+    grid.addEventListener('click', (e) => {
+      const card = e.target.closest('.world-card[data-i]');
+      if (!card) return;
+      const c = WORLD_CITIES[Number(card.dataset.i)];
+      if (global.ARS && ARS.Router) {
+        sessionStorage.setItem('ars:pendingCity', c.city + ',' + c.country);
+        ARS.Router.load('location');
+      }
+    });
+
     const countEl = document.getElementById('worldCount');
     if (countEl) countEl.textContent = WORLD_CITIES.length + ' cities';
-    fetchWorldCities().then(startWorldClocks);
+
+    applyFilter();
+    startWorldClocks();
   }
 
   // Expose for page scripts
